@@ -43,7 +43,8 @@ function previousPage() {
 }
 
 let swipeStart = null;
-const minimumSwipeDistance = 5;
+const minimumSwipeDistance = 50;
+const verticalSwipeTolerance = 30;
 
 document.addEventListener("pointerdown", (event) => {
     if (!event.isPrimary || event.button !== 0) {
@@ -66,7 +67,10 @@ document.addEventListener("pointerup", (event) => {
     const deltaY = event.clientY - swipeStart.y;
     swipeStart = null;
 
-    if (Math.abs(deltaX) < minimumSwipeDistance || Math.abs(deltaX) <= Math.abs(deltaY)) {
+    if (
+        Math.abs(deltaX) < minimumSwipeDistance ||
+        Math.abs(deltaY) > Math.abs(deltaX) + verticalSwipeTolerance
+    ) {
         return;
     }
 

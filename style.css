@@ -72,6 +72,7 @@ h4, p{
 body{
     margin: 0;
     padding: 0;
+    touch-action: pan-y;
 }
 .layout{
     margin: 0;
@@ -90,23 +91,29 @@ body{
     border:solid 2px var(--fourthColor);
 }
 button{
+    box-sizing: border-box;
+    width: 2.5rem;
+    height: 2.5rem;
+    display: grid;
+    place-items: center;
     border: none;
     z-index: 20;
     position: absolute;
-    padding: 0px 5px 5px 5px;
+    padding: 0;
+    line-height: 1;
     background-color: var(--fourthColor);
     color: white;
     font-weight: bolder;
 }
 #prevButt{
-    border-radius: .25rem;
-    bottom:6vh;
-    left: 8vw;
+    bottom:10vh;
+    left: 23vw;
+    border-radius: 2rem;
 }
 #nextButt{
-    border-radius: .25rem;
-    bottom:6vh;
-    right: 4vw;
+    bottom:10vh;
+    right: 20vw;
+    border-radius: 2rem;
 }
 .programe{
     position: absolute;
@@ -125,7 +132,7 @@ button{
     width: 99%;
     height: 100%;
     box-shadow: .1em .1em .25em rgb(160, 165, 160);
-    transition: transform 0.8s ease-in-out;
+    transition: transform 0.8s cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 .page_1{
     padding: .75rem;
