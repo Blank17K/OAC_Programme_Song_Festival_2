@@ -41,3 +41,42 @@ function previousPage() {
     previouspage.classList.remove("flip");
     currentIndex--;
 }
+
+let swipeStart = null;
+const minimumSwipeDistance = 5;
+
+document.addEventListener("pointerdown", (event) => {
+    if (!event.isPrimary || event.button !== 0) {
+        return;
+    }
+
+    swipeStart = {
+        pointerId: event.pointerId,
+        x: event.clientX,
+        y: event.clientY
+    };
+});
+
+document.addEventListener("pointerup", (event) => {
+    if (!swipeStart || event.pointerId !== swipeStart.pointerId) {
+        return;
+    }
+
+    const deltaX = event.clientX - swipeStart.x;
+    const deltaY = event.clientY - swipeStart.y;
+    swipeStart = null;
+
+    if (Math.abs(deltaX) < minimumSwipeDistance || Math.abs(deltaX) <= Math.abs(deltaY)) {
+        return;
+    }
+
+    if (deltaX < 0) {
+        nextPage();
+    } else {
+        previousPage();
+    }
+});
+
+document.addEventListener("pointercancel", () => {
+    swipeStart = null;
+});
