@@ -106,12 +106,12 @@ button{
     font-weight: bolder;
 }
 #prevButt{
-    bottom:4vh;
+    bottom:2vh;
     left: 23vw;
     border-radius: 2rem;
 }
 #nextButt{
-    bottom:4vh;
+    bottom:2vh;
     right: 20vw;
     border-radius: 2rem;
 }
@@ -261,11 +261,11 @@ table{
         color: var(--primaryColor) !important;
         background-color: var(--TheadColor) !important;
         border: solid 1px var(--primaryColor);
-        font-size: 1.5em;
+        font-size: 1.75em;
     }
     .tableEdit tbody tr td{
         border: solid 1px var(--secondaryColor);
-        font-size: 1em;
+        font-size: 1.5em;
         color:var(--headingColor)
     }
 
