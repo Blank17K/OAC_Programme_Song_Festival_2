@@ -106,12 +106,12 @@ button{
     font-weight: bolder;
 }
 #prevButt{
-    bottom:6vh;
+    bottom:4vh;
     left: 23vw;
     border-radius: 2rem;
 }
 #nextButt{
-    bottom:6vh;
+    bottom:4vh;
     right: 20vw;
     border-radius: 2rem;
 }
