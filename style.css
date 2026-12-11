@@ -106,12 +106,12 @@ button{
     font-weight: bolder;
 }
 #prevButt{
-    bottom:10vh;
+    bottom:6vh;
     left: 23vw;
     border-radius: 2rem;
 }
 #nextButt{
-    bottom:10vh;
+    bottom:6vh;
     right: 20vw;
     border-radius: 2rem;
 }
@@ -198,10 +198,22 @@ button{
     font-size: 1.5em;
     color: var(--headingColor);
 }
+.endTime h1{
+    font-size: 1em;
+    color: var(--headingColor);
+}
 .lunchTime h4{
     font-size: .5em;
     color:var(--fourthColor);
     margin: 0;
+}
+.endTime h4{
+    font-size: .5em;
+    color:var(--fourthColor);
+    margin: 0;
+}
+table{
+    margin-bottom: .5   rem !important;
 }
 .Header h3{
     font-family: 'Cormorant Garamond', serif;
@@ -233,11 +245,11 @@ button{
         color: var(--primaryColor) !important;
         background-color: var(--TheadColor) !important;
         border: solid 1px var(--primaryColor);
-        font-size: 1.75em;
+        font-size: 1.5em;
     }
     .tableEdit tbody tr td{
         border: solid 1px var(--secondaryColor);
-        font-size: 1.25em;
+        font-size: 1em;
         color:var(--headingColor)
     }
 
@@ -249,11 +261,11 @@ button{
         color: var(--primaryColor) !important;
         background-color: var(--TheadColor) !important;
         border: solid 1px var(--primaryColor);
-        font-size: 1.75em;
+        font-size: 1.5em;
     }
     .tableEdit tbody tr td{
         border: solid 1px var(--secondaryColor);
-        font-size: 1.25em;
+        font-size: 1em;
         color:var(--headingColor)
     }
 
@@ -281,6 +293,17 @@ button{
     }
     .Footer{
         position: relative;
+    }
+    .tableEdit tbody tr td{
+        border: solid 1px var(--secondaryColor);
+        font-size: 1.5em;
+        color:var(--headingColor)
+    }
+    .tableEdit thead th{
+        color: var(--primaryColor) !important;
+        background-color: var(--TheadColor) !important;
+        border: solid 1px var(--primaryColor);
+        font-size: 1.75em;
     }
 }
 @media screen and (min-width: 771px) {

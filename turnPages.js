@@ -43,8 +43,8 @@ function previousPage() {
 }
 
 let swipeStart = null;
-const minimumSwipeDistance = 50;
-const verticalSwipeTolerance = 30;
+const minimumSwipeDistance = 100;
+const verticalSwipeTolerance = 20;
 
 document.addEventListener("pointerdown", (event) => {
     if (!event.isPrimary || event.button !== 0) {
