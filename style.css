@@ -1,0 +1,324 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+:root{
+    --backgroundColor: #ffe695;
+    --primaryColor: #FFF9F6;
+    --thirdColor: #F8C8DC;
+    --fourthColor: #C983A0;
+    --secondaryColor: #FFF9F4;
+    --someWhite: #FFF4F7;    
+    --headingColor: #492637;
+    --TheadColor:#733952;
+}
+.flowerFrame{
+    position: absolute;
+    width: 8rem;
+    z-index: 0;
+}
+.fF1{
+    top: 0;
+    left: 0;
+    transform: scaleX(-1);
+}
+.fF2{
+    top: 0;
+    right: 0;
+ 
+}
+.fF3{
+    bottom: 0;
+    left: 0;
+    transform: rotate(180deg);
+}
+.fF4{
+    bottom: 0;
+    right: 0;
+    transform: rotate(180deg) scaleX(-1);
+}
+.imgContain{
+    margin: 0 1.5rem;
+    padding: 1rem;
+}
+h1, h2{
+    font-family: 'Cormorant Garamond', serif;
+}
+.coverPage{
+    overflow-y:scroll;
+}
+.coverPage h1{
+    font-size: 3em;
+    line-height: 0.8;
+    color:var(--headingColor);
+}
+.eventDetails_1 h2{
+    color:var(--headingColor);
+    font-size: 1em;
+}
+h4, p{
+    font-family: 'Inter',sans-serif;
+}
+.coverPage h4{
+    font-size: .5em;
+    margin: 0;  
+}
+.eventDetails_2{
+    padding-top: .5rem;
+}
+.eventDetails_2 h4{
+    color: var(--fourthColor);
+}
+.eventDetails_2 h3{
+    font-size: .75em;
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+.layout{
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+    background:radial-gradient(circle, var(--fourthColor) 0%, var(--headingColor) 100%);
+    overflow: hidden;
+}
+.eventDetails{
+    padding: .25rem 2rem;
+}
+.eventDetails_1{
+    padding: .5rem;
+    background-color: var(--secondaryColor);
+    color: var(--fourthColor);
+    border:solid 2px var(--fourthColor);
+}
+button{
+    border: none;
+    z-index: 20;
+    position: absolute;
+    padding: 0px 5px 5px 5px;
+    background-color: var(--fourthColor);
+    color: white;
+    font-weight: bolder;
+}
+#prevButt{
+    border-radius: .25rem;
+    bottom:6vh;
+    left: 8vw;
+}
+#nextButt{
+    border-radius: .25rem;
+    bottom:6vh;
+    right: 4vw;
+}
+.programe{
+    position: absolute;
+    width: 85vw;
+    height: 90vh;
+    background-color: var(--primaryColor);
+    top:5vh;
+    left:10vw;
+    right: 10vw;
+    bottom: 5vh;
+    perspective: 1200px;
+}
+.pages{
+    transform-origin: left;
+    position: absolute;
+    width: 99%;
+    height: 100%;
+    box-shadow: .1em .1em .25em rgb(160, 165, 160);
+    transition: transform 0.8s ease-in-out;
+}
+.page_1{
+    padding: .75rem;
+    z-index: 6;
+    background-color: var(--thirdColor);
+}
+.page_1 .coverPage{
+    padding-top:1rem;
+    border: solid .20rem var(--fourthColor);
+    border-radius:.25rem;
+    width: 100%;
+    height: 100%;
+}
+.page_2,
+.page_3{
+    padding: .75rem;
+    background-color: var(--primaryColor);
+}
+.page_2{
+    z-index: 5;
+}
+.page_3{
+    z-index: 4;
+}
+.Header.row .officerImg{
+    position: relative;
+    align-self: stretch;
+    overflow: hidden;
+    border-radius: .25rem;
+}
+.Header.row .officerImg img{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+.page_2 .container,
+.page_3 .container{
+    border: solid .20rem var(--fourthColor);
+    border-radius:.25rem;
+    padding: 1rem;
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+.container .Header{
+        color: var(--headingColor);
+}
+.container hr{
+    border: solid 1px var(--fourthColor);
+}
+.Header h4{
+    font-size: .5em;
+    margin: 0;
+}
+.Header h1{
+    font-size: 2em;
+    margin: 0;
+}
+.lunchTime h1{
+    font-size: 1.5em;
+    color: var(--headingColor);
+}
+.lunchTime h4{
+    font-size: .5em;
+    color:var(--fourthColor);
+    margin: 0;
+}
+.Header h3{
+    font-family: 'Cormorant Garamond', serif;
+}
+.Footer p{
+    font-size: .5em;
+}
+.Footer{
+    width: 90%;
+    overflow-x: hidden;
+}
+.Footer p:nth-child(2){
+    text-align: right;
+}
+.flip{
+    transform: translateX(-5px) rotateY(-180deg);
+}
+
+/*--------------------------------------------------------------*/
+.songFestivalIcon{
+    width: 100%;
+}
+@media screen and (max-width: 500px){
+    .Footer{
+        position: absolute;
+        bottom: 0;
+    }
+    .tableEdit thead th{
+        color: var(--primaryColor) !important;
+        background-color: var(--TheadColor) !important;
+        border: solid 1px var(--primaryColor);
+        font-size: 1.75em;
+    }
+    .tableEdit tbody tr td{
+        border: solid 1px var(--secondaryColor);
+        font-size: 1.25em;
+        color:var(--headingColor)
+    }
+
+    .tableEdit tbody tr:nth-child(odd) > *{
+        background-color: var(--someWhite) !important;
+    }
+}
+.tableEdit thead th{
+        color: var(--primaryColor) !important;
+        background-color: var(--TheadColor) !important;
+        border: solid 1px var(--primaryColor);
+        font-size: 1.75em;
+    }
+    .tableEdit tbody tr td{
+        border: solid 1px var(--secondaryColor);
+        font-size: 1.25em;
+        color:var(--headingColor)
+    }
+
+    .tableEdit tbody tr:nth-child(odd) > *{
+        background-color: var(--someWhite) !important;
+    }
+@media screen and (max-width: 770px){
+    .screenIsbig{
+        display: none;
+    }
+    .Header.row{
+        margin-bottom: 1rem;
+    }
+    .pages .container{
+        max-height: 90%;
+        overflow-y: auto;
+    }
+    table{
+        font-size: .5em;
+    }
+}
+@media screen and (min-width: 500px) {
+    .imgContain{
+        margin: 0 12rem;
+    }
+    .Footer{
+        position: relative;
+    }
+}
+@media screen and (min-width: 771px) {
+    .layout{
+        display: none;
+    }
+    .screenIsbig{
+        display: block;
+        position: absolute;
+        width: 100vw;
+        height: 100vh;
+        background-color: var(--secondaryColor);
+    }
+    button{
+        display: none;
+    }
+    .screenIsbig h1{
+        text-align: center;
+        font-size: 3em;
+        position: absolute;
+        top: 25vh;
+        left: 25vw;
+        right: 25vw;
+        color: var(--fourthColor);
+    }
+}
+.container{
+    transition: opacity 0.8s 0.2s;
+}
+.flip .container{
+    opacity: 0;
+}
+::-webkit-scrollbar {
+    height: 1em;  /* Height of horizontal scrollbar */
+    width: .25em   /* Width for vertical scrollbar */
+}
+
+::-webkit-scrollbar-track {
+    background: var(--fourthColor);  /* Dark blue track */
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--thirdColor);  /* Gold thumb */
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--thirdColor);  /* Darker gold on hover */
+}
